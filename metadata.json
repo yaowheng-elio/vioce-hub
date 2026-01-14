@@ -1,0 +1,7 @@
+{
+  "name": "mvp1-6",
+  "description": "An AI-powered parenting companion that captures sound, analyzes growth, and turns moments into memories using IoT and Gemini AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
